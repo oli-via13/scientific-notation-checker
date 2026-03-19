@@ -1,0 +1,242 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #FDC3A1, #F57799);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* MENU */
+.menu {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    display: flex;
+    gap: 35px;
+    justify-content: flex-start;
+}
+
+.menu-item {
+    position: relative;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-2px);
+}
+
+/* DROPDOWN */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 28px;
+    left: 0;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 120px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+}
+
+.dropdown div {
+    padding: 10px;
+    transition: 0.2s;
+}
+
+.dropdown div:hover {
+    background: #eee;
+}
+
+.menu-item:hover .dropdown {
+    display: block;
+}
+
+/* CONTAINER */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 35px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    text-align: center;
+    width: 420px;
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* INPUT */
+input {
+    width: 85%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+/* BUTTON */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to right, #FB9B8F);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* RESULT */
+.result {
+    margin-top: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.yes {
+    color: green;
+}
+
+.no {
+    color: red;
+}
+
+/* CONVERT */
+.convert {
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+
+/* IDENTITAS POJOK KANAN BAWAH */
+.footer-id {
+    position: fixed;
+    bottom: 15px;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(5px);
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== IPHONE 13 (390px) ===== */
+@media (max-width: 375px) {
+
+    body {
+        padding: 15px;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    /* MENU */
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 5px;
+        font-size: 13px;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(12px);
+        z-index: 1000;
+    }
+
+    /* CONTAINER */
+    .container {
+        margin-top: 80px;
+        width: 100%;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    /* TITLE */
+    h1 {
+        font-size: 16px;
+    }
+
+    /* INPUT */
+    input {
+        width: 100%;
+        padding: 13px;
+        font-size: 14px;
+        border-radius: 10px;
+    }
+
+    /* BUTTON */
+    button {
+        width: 100%;
+        padding: 13px;
+        font-size: 14px;
+        border-radius: 10px;
+    }
+
+    /* RESULT */
+    .result {
+        font-size: 18px;
+    }
+
+    .convert {
+        font-size: 14px;
+    }
+
+    /* DROPDOWN */
+    .dropdown {
+        top: 35px;
+        left: 0;
+    }
+
+     .footer-id {
+        font-size: 11px;
+        bottom: 10px;
+        right: 10px;
+    }
+
+}
